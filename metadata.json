@@ -1,0 +1,8 @@
+{
+  "name": "Vietnam Motion Journey",
+  "description": "A scroll-driven cinematic journey from misty mountains to lantern towns, beaches, islands, and modern cities in Vietnam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
